@@ -1,0 +1,28 @@
+name: Suggest a mod
+description: A new mod for the list, or a new version of one
+title: "Mod: "
+labels: [mod]
+body:
+  - type: input
+    id: address
+    attributes:
+      label: Address of the zip
+      description: In a release on GitHub
+      placeholder: https://github.com/you/your-mod/releases/download/v1.0/your-mod.zip
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send it
+      options:
+        - label: It is my own work, or I have its makers' permission to share it
+          required: true
+        - label: None of a game's own files are in it
+          required: true
+        - label: I have tried this version in SSX Universe
+          required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else

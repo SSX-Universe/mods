@@ -1,0 +1,17 @@
+name: Something is wrong with a mod
+description: It is broken, isn't its author's to share, or has a game's own files in it
+title: "Problem: "
+labels: [problem]
+body:
+  - type: input
+    id: mod
+    attributes:
+      label: Which mod
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+    validations:
+      required: true

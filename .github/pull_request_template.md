@@ -1,0 +1,3 @@
+- [ ] It is my own work, or I have its makers' permission to share it.
+- [ ] None of a game's own files are in it.
+- [ ] I have tried this version in SSX Universe.
